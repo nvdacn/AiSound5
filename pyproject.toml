@@ -41,6 +41,9 @@ dependencies = [
 [project.urls]
 Repository = "https://github.com/nvdacn/AiSound5"
 
+[tool.setuptools]
+packages = []
+
 [tool.ruff]
 line-length = 110
 
@@ -85,8 +88,6 @@ logger-objects = ["logHandler.log"]
 # sconscripts contains many inbuilt functions not recognised by the lint,
 # so ignore F821.
 "sconstruct" = ["F821"]
-# Legacy ctypes wrapper intentionally imports the ctypes surface into module scope.
-"addon/synthDrivers/aisound/_aisound.py" = ["F403", "F405"]
 
 [tool.pyright]
 venvPath = ".venv"

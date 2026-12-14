@@ -1,34 +1,174 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# Simplified Chinese translation for AiSound5.
 msgid ""
 msgstr ""
-"Project-Id-Version: 'AiSound5' '24.04'\n"
+"Project-Id-Version: AiSound5 2026.12.14\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2024-04-01 23:00+0800\n"
-"PO-Revision-Date: 2024-04-01 23:03+0800\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"POT-Creation-Date: 2026-12-14 19:00+0800\n"
+"PO-Revision-Date: 2026-12-14 18:57+0800\n"
+"Last-Translator: AiSound5 contributors\n"
+"Language-Team: Simplified Chinese\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.4.2\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
-#. Add-on summary, usually the user visible name of the addon.
-#. Translators: Summary for this add-on
-#. to be shown on installation and add-on information found in Add-ons Manager.
-#: buildVars.py:23
+#. Translators: Speaking rate multiplier; 1.0 keeps the original speed.
+#: addon\synthDrivers\aisound\driver.py:62
+msgid "Rate multiplier"
+msgstr "语速倍率"
+
+#. Translators: The reading style used by Chinese voices.
+#: addon\synthDrivers\aisound\driver.py:65
+msgid "Reading style"
+msgstr "朗读风格"
+
+#. Translators: Automatically route text between the primary and second voices.
+#: addon\synthDrivers\aisound\driver.py:70
+msgid "Dual voice mode"
+msgstr "双语音模式"
+
+#. Translators: Alternate voice for bilingual speech.
+#: addon\synthDrivers\aisound\driver.py:75
+msgid "Second voice"
+msgstr "第二语音"
+
+#. Translators: Rate for the second voice.
+#: addon\synthDrivers\aisound\driver.py:79
+msgid "Second voice rate"
+msgstr "第二语音语速"
+
+#. Translators: Pitch for the second voice.
+#: addon\synthDrivers\aisound\driver.py:86
+msgid "Second voice pitch"
+msgstr "第二语音音调"
+
+#. Translators: Volume for the second voice.
+#: addon\synthDrivers\aisound\driver.py:93
+msgid "Second voice volume"
+msgstr "第二语音音量"
+
+#. Translators: Minimum number of integer digits for spelling them out.
+#: addon\synthDrivers\aisound\driver.py:98
+msgid "Number reading"
+msgstr "数字读法"
+
+#. Translators: Route digits to the preceding voice instead of the current language voice.
+#: addon\synthDrivers\aisound\driver.py:100
+msgid "Numbers follow the previous voice"
+msgstr "数字跟随前一语音"
+
+#. Translators: Route punctuation to the preceding language.
+#: addon\synthDrivers\aisound\driver.py:104
+msgid "Punctuation follows the previous voice"
+msgstr "标点跟随前一语音"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:159
+msgid "Baby Xu, Mandarin"
+msgstr "许小宝（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:161
+msgid "Da Long, Cantonese"
+msgstr "大龙（粤语）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:163
+msgid "Donald Duck, Mandarin"
+msgstr "唐老鸭（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:165
+msgid "Duo Xu, Mandarin"
+msgstr "许多（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:167
+msgid "Jiu Xu, Mandarin"
+msgstr "许久（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:169
+msgid "Xiao Feng, Mandarin"
+msgstr "小峰（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:171
+msgid "Xiao Mei, Cantonese"
+msgstr "小梅（粤语）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:173
+msgid "Xiao Ping, Mandarin"
+msgstr "小萍（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:175
+msgid "Yan Ping, Mandarin"
+msgstr "小燕（普通话）"
+
+#. Translators: Voice name and language in the synthesizer settings.
+#: addon\synthDrivers\aisound\driver.py:177
+msgid "Catherine, English"
+msgstr "Catherine（英语）"
+
+#. Translators: Chinese words are read continuously, using native style 1.
+#: addon\synthDrivers\aisound\driver.py:189
+msgid "Continuous (default)"
+msgstr "连贯朗读（默认）"
+
+#. Translators: Native style 0 separates and lengthens Chinese syllables.
+#: addon\synthDrivers\aisound\driver.py:191
+msgid "Separated characters"
+msgstr "逐字停顿"
+
+#. Translators: The engine's third style; it can sound the same as continuous reading.
+#: addon\synthDrivers\aisound\driver.py:193
+msgid "Native style 2"
+msgstr "原生风格 2"
+
+#. Translators: Speaking rate multiplier, for example 1.5 times.
+#: addon\synthDrivers\aisound\driver.py:201
+#, python-brace-format
+msgid "{factor} times"
+msgstr "{factor} 倍"
+
+#. Translators: Number of digits at which to spell an integer digit by digit.
+#: addon\synthDrivers\aisound\driver.py:211
+#, python-brace-format
+msgid "Read {count} or more digits one at a time"
+msgstr "{count} 位及以上逐位朗读"
+
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store
+#: buildVars.py:21
 msgid "AiSound5 Chinese TTS Add-On For NVDA"
-msgstr "AiSound5 中文 TTS"
+msgstr "AiSound5 中文语音合成器"
 
 #. Add-on description
-#. Translators: Long description to be shown for this add-on on add-on information from add-ons manager
-#: buildVars.py:26
+#. Translators: Long description to be shown for this add-on on add-on information from add-on store
+#: buildVars.py:24
 msgid ""
 "This is an NVDA speech synthesizer that supports Chinese and requires no "
 "other dependencies."
 msgstr "这是一个支持中文的 NVDA 语音合成器，无需其他依赖。"
+
+#. Brief changelog for this version
+#. Translators: what's new content for the add-on version to be shown in the add-on store
+#: buildVars.py:29
+msgid ""
+"### 2026.12.14\n"
+"\n"
+"- Native synthesis for 32-bit and 64-bit NVDA.\n"
+"- Chinese/English voice switching with independent second-voice settings.\n"
+"- Adjustable rate multiplier and reading styles, with continuous Chinese reading by default.\n"
+"- Simplified Chinese settings and help."
+msgstr ""
+"### 2026.12.14\n"
+"\n"
+"- 原生支持 32 位和 64 位 NVDA。\n"
+"- 支持中英文语音切换，第二语音可独立设置。\n"
+"- 支持语速倍率和朗读风格调节，中文默认连贯朗读。\n"
+"- 补齐简体中文设置和帮助。"

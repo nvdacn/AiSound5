@@ -17,7 +17,7 @@ jobs:
     # Do not modify this repo name with your own one! (should remain the template)
     if: github.repository != 'nvaccess/addonTemplate'
 
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
 
     steps:
     - name: Checkout repo
@@ -28,15 +28,30 @@ jobs:
         enable-cache: true
     - name: Install dependencies
       run: |
-        sudo apt-get update  -y
-        sudo apt-get install -y gettext
+        choco install gettext -y --no-progress
         uv sync
 
     - name: Code checks
-      run: export SKIP=no-commit-to-branch,pyright; uv run pre-commit run --all-files
+      run: |
+        $env:SKIP='no-commit-to-branch,pyright'
+        uv run pre-commit run --all-files
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+    - name: Driver checks
+      run: uv run python -m unittest discover -s tests
 
     - name: building addon
-      run: uv run scons && uv run scons pot
+      run: |
+        uv run scons -j 4
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
+        uv run scons pot
+
+    - name: Bundled DLL checks
+      run: |
+        uv run python tests/native_check.py --output .build/native-check-x64.json
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
+        uv run --no-project --python cpython-3.13-windows-x86-none python tests/native_check.py --output .build/native-check-x86.json --compare .build/native-check-x64.json
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
     - uses: actions/upload-artifact@v7
       with:

@@ -23,12 +23,15 @@ addon_info = AddonInfo(
 	# Translators: Long description to be shown for this add-on on add-on information from add-on store
 	addon_description=_("""This is an NVDA speech synthesizer that supports Chinese and requires no other dependencies."""),
 	# version
-	addon_version="2026.05",
+	addon_version="2026.12.14",
 	# Brief changelog for this version
 	# Translators: what's new content for the add-on version to be shown in the add-on store
-	addon_changelog=_("""### 2026.05
+	addon_changelog=_("""### 2026.12.14
 
-Bump version, compatible with NVDA 2026.1.0."""),
+- Native synthesis for 32-bit and 64-bit NVDA.
+- Chinese/English voice switching with independent second-voice settings.
+- Adjustable rate multiplier and reading styles, with continuous Chinese reading by default.
+- Simplified Chinese settings and help."""),
 	# Author(s)
 	addon_author="NVDA Contributors",
 	# URL for the add-on documentation support
@@ -38,7 +41,7 @@ Bump version, compatible with NVDA 2026.1.0."""),
 	# Documentation file name
 	addon_docFileName="readme.html",
 	# Minimum NVDA version supported (e.g. "2019.3.0", minor version is optional)
-	addon_minimumNVDAVersion="2021.1.0",
+	addon_minimumNVDAVersion="2023.1.0",
 	# Last NVDA version supported/tested (e.g. "2024.4.0", ideally more recent than minimum version)
 	addon_lastTestedNVDAVersion="2026.1.0",
 	# Add-on update channel (default is None, denoting stable releases,
@@ -59,7 +62,7 @@ Bump version, compatible with NVDA 2026.1.0."""),
 # pythonSources = ["addon/globalPlugins/*.py"]
 # For more information on SCons Glob expressions please take a look at:
 # https://scons.org/doc/production/HTML/scons-user/apd.html
-pythonSources: list[str] = []
+pythonSources: list[str] = ["addon/synthDrivers/aisound/*.py"]
 
 # Files that contain strings for translation. Usually your python sources
 i18nSources: list[str] = pythonSources + ["buildVars.py"]
@@ -68,7 +71,7 @@ i18nSources: list[str] = pythonSources + ["buildVars.py"]
 # Paths are relative to the addon directory, not to the root directory of your addon sources.
 # You can either list every file (using ""/") as a path separator,
 # or use glob expressions.
-excludedFiles: list[str] = []
+excludedFiles: list[str] = ["*.pyc", "*.pyo", "__pycache__/*"]
 
 # Base language for the NVDA add-on
 # If your add-on is written in a language other than english, modify this variable.

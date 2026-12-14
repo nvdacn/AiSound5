@@ -33,6 +33,7 @@ repos:
       args: ["--branch", "main", "--branch", "master", ]
     # Checks that large files have not been added. Default cut-off for "large" files is 500kb.
     - id: check-added-large-files
+      exclude: ^addon/synthDrivers/aisound/(HKAISound(32|64)\.dll|Resource(\.en)?\.irf)$
     # Checks python syntax
     - id: check-ast
     # Checks for filenames that will conflict on case insensitive filesystems (the majority of Windows filesystems, most of the time)
