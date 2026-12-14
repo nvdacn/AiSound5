@@ -28,10 +28,12 @@ addon_info = AddonInfo(
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_("""### 2026.12.14
 
-- Native synthesis for 32-bit and 64-bit NVDA.
-- Chinese/English voice switching with independent second-voice settings.
-- Adjustable rate multiplier and reading styles, with continuous Chinese reading by default.
-- Simplified Chinese settings and help."""),
+- Added native support for 32-bit and 64-bit NVDA without a 32-bit speech bridge.
+- Added Chinese/English dual voice mode, with independent rate, pitch and volume settings for the second voice.
+- Added an adjustable rate multiplier from 1.0 to 6.0.
+- Added a reading style setting.
+- Updated translations and documentation.
+- Requires NVDA 2023.1 or later."""),
 	# Author(s)
 	addon_author="NVDA Contributors",
 	# URL for the add-on documentation support
